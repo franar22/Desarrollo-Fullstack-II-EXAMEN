@@ -1,0 +1,2 @@
+
+export { ProductComponent } from './ProductComponent';
